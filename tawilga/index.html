@@ -3,7 +3,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-    <title>Гэр Мод — байрны тавилга</title>
+    <title>BABI MEBEL — байрны тавилга</title>
     <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Golos+Text:wght@400;500;600&display=swap&subset=cyrillic" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
@@ -15,6 +15,7 @@
         <nav>
             <a href="#baraa">Бүтээгдэхүүн</a>
             <a href="#portfolio">Хийсэн ажлууд</a>
+            <a href="#material">Материал</a>
             <a href="#zahialga">Захиалгаар</a>
             <a class="keep" href="#holboo">Холбоо барих</a>
             <button id="themeToggle" class="theme-btn" title="Өнгө солих">🌙</button>
@@ -41,8 +42,7 @@
         <div class="grid">
             <div class="card"><span class="tag"></span><h3>Зочны өрөө</h3><p> ТВ тавиур, ном хадгалах тавиур, гоёлын шилэн шүүгээ.</p><span class="price">₮890,000-аас</span></div>
             <div class="card"><span class="tag"></span><h3>Унтлагын өрөө</h3><p> хувцасны шүүгээ, тольтой тавиур.</p><span class="price">₮1,200,000-аас</span></div>
-            <div class="card"><span class="tag"></span><h3>Гал тогоо</h3><p>Гал тогооны шүүгээ</p><span class="price">₮650,000-аас</span></div>
-           
+            <div class="card"><span class="tag"></span><h3>Гал тогоо</h3><p>Гал тогооны иж бүрдэл</p><span class="price">₮1,300,000-аас</span></div>
         </div>
     </div>
 </section>
@@ -104,6 +104,27 @@
     </div>
 </section>
 
+<section id="material">
+    <div class="wrap">
+        <h2>Материал, тоноглол, бичлэг, нийтлэл</h2>
+        <p class="lead">Материал, өнгөө сонгож, угсралтын бичлэг үзэж, зөвлөгөө уншаарай.</p>
+        <div class="grid">
+            <div class="card"><span class="tag"></span><h3>Материал, өнгө</h3>
+                <p>ЛДСП, МДФ, мод, уян чулуун хавтан. Үнэтэй нь.</p>
+                <button class="btn" data-open="mat">Үзэх</button></div>
+            <div class="card"><span class="tag"></span><h3>Бичлэг</h3>
+                <p>Угсралт, үйлдвэрлэлийн бичлэг.</p>
+                <button class="btn" data-open="vid">Үзэх</button></div>
+            <div class="card"><span class="tag"></span><h3>Нийтлэл</h3>
+                <p>Тавилга захиалах, арчлах зөвлөгөө.</p>
+                <button class="btn" data-open="post">Унших</button></div>
+            <div class="card"><span class="tag"></span><h3>Тоноглол</h3>
+                <p>Зам, нугас, бариул, гүйдэг хаалганы систем.</p>
+                <button class="btn" data-open="hw">Үзэх</button></div>
+        </div>
+    </div>
+</section>
+
 <section id="zahialga">
     <div class="wrap split">
         <div>
@@ -111,9 +132,9 @@
             <p class="lead">Өрөө жижиг, хэлбэр нь хачин байвал бэлэн тавилга таардаггүй. Бид таны хэмжээнд яг тааруулж хийнэ: орцны шүүгээ, хананд суулгасан шүүгээ, гал тогоо гэх мэт.</p>
             <p class="lead">Материал: ЛДСП, МДФ, мод. Өнгө, бариулыг та сонгоно.</p>
         </div>
-        <ol class="steps"> 
+        <ol class="steps">
             <li><b>Хэмжилт хийнэ</b><span>Таны байранд ирж хэмжээ авна.</span></li>
-             <li><b>Материал сонгоно</b><span>Таны сонголтоос хамгийн зөв материал сонгоно.</span></li>
+            <li><b>Материал сонгоно</b><span>Таны сонголтоос хамгийн зөв материал сонгоно.</span></li>
             <li><b>Зураг, үнэ гаргана</b><span>3D зураг болон нарийвчилсан үнийн санал өгнө.</span></li>
             <li><b>Угсарч өгнө</b><span>Хүргэлт, угсралтыг бид хариуцна.</span></li>
         </ol>
@@ -178,126 +199,56 @@
     </div>
 </div>
 
-<script>
-/* =====================================================
-   ЭНД ӨӨРИЙНХӨӨ АЖЛУУДЫГ ЗАСНА (10 ширхэг)
-   img   : зургийн зам (img хавтас руу хийнэ)
-   price : хийсэн үнэ (₮, зөвхөн тоо)
-   info  : тайлбар (шинэ мөр = \n)
-   ===================================================== */
-var WORKS = [
- {img:'img/photo1.jpg',  title:'Орчин үеийн гал тогоо',      price:3200000, info:'Материал: Солонгос МДФ\nБаталгаа: 3 жил\nБайр: 3 өрөө, Баянзүрх'},
- {img:'img/img/photo2.jpg',  title:'Давхар хувцасны шүүгээтэй ор', price:2450000, info:'Материал: Орос ЛДСП\nБаталгаа: 2 жил'},
- {img:'img/img/photo3.jpg',  title:'Хананд суулгасан ТВ тавиур',  price:1850000, info:'Материал: Цэвэр мод\nБаталгаа: 5 жил'},
- {img:'img/img/photo4.jpg',  title:'Ажлын өрөөний ширээ',         price:780000,  info:'Материал: ЛДСП'},
- {img:'img/img/photo5.jpg',  title:'Орцны шүүгээ',                price:950000,  info:'Материал: МДФ'},
- {img:'img/img/photo6.jpg',  title:'Хоолны ширээ, сандал',        price:1300000, info:'Материал: Мод'},
- {img:'img/img/photo7.jpg',  title:'Номын шүүгээ',                price:1100000, info:'Материал: ЛДСП'},
- {img:'img/img/photo8.jpg',  title:'Хүүхдийн өрөөний иж бүрдэл',  price:2900000, info:'Материал: ЛДСП, МДФ'},
- {img:'img/img/photo9.jpg',  title:'Тольтой тавиур, тумб',        price:640000,  info:'Материал: МДФ'},
- {img:'img/img/photo10.jpg', title:'Буйдан, журнал ширээ',        price:2100000, info:'Материал: Даавуу, мод'}
-];
+<!-- ===== Материал / Бичлэг / Нийтлэл — тусдаа цонх ===== -->
+<div class="modal" id="libModal" hidden role="dialog" aria-modal="true" aria-label="Материал, бичлэг, нийтлэл">
+    <div class="modal-box">
+        <button class="modal-close" id="libClose" aria-label="Хаах">&times;</button>
 
-function money(n){ return '₮' + Number(n).toLocaleString('en-US'); }
-function esc(s){ return String(s).replace(/[&<>"]/g, function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); }
-function imgTag(w){ return '<img src="'+esc(w.img)+'" alt="'+esc(w.title)+'" loading="lazy" onerror="this.remove()">'; }
+        <div class="filter-bar" id="libTabs">
+            <button class="filter-btn active" data-tab="mat">Материал</button>
+            <button class="filter-btn" data-tab="hw">Тоноглол</button>
+            <button class="filter-btn" data-tab="vid">Бичлэг</button>
+            <button class="filter-btn" data-tab="post">Нийтлэл</button>
+        </div>
 
-/* ---- Загвар солих ---- */
-var themeToggle = document.getElementById('themeToggle');
-var root = document.documentElement;
-try{
-  var saved = localStorage.getItem('theme');
-  if(saved){ root.setAttribute('data-theme', saved); themeToggle.textContent = saved==='dark' ? '☀️' : '🌙'; }
-}catch(e){}
-themeToggle.addEventListener('click', function(){
-  var next = root.getAttribute('data-theme')==='dark' ? 'light' : 'dark';
-  root.setAttribute('data-theme', next);
-  themeToggle.textContent = next==='dark' ? '☀️' : '🌙';
-  try{ localStorage.setItem('theme', next); }catch(e){}
-});
+        <div id="tab-mat">
+            <div class="filter-bar" id="matFilter">
+                <button class="filter-btn active" data-mat="all">Бүгд</button>
+                <button class="filter-btn" data-mat="ldsp">ЛДСП</button>
+                <button class="filter-btn" data-mat="mdf">МДФ</button>
+                <button class="filter-btn" data-mat="wood">Мод</button>
+                <button class="filter-btn" data-mat="stone">Уян чулуун хавтан</button>
+            </div>
+            <div class="mat-grid" id="matGrid"></div>
+            <p class="mat-note" id="matPicked">Өнгө дээр дарж дэлгэрэнгүй үзнэ үү.</p>
+            
+        </div>
 
-/* ---- Шүүлтүүр + эргэдэг карт ---- */
-document.querySelectorAll('.filter-btn').forEach(function(b){
-  b.addEventListener('click', function(){
-    var cat = b.getAttribute('data-filter');
-    document.querySelectorAll('.filter-btn').forEach(function(x){ x.classList.remove('active'); });
-    b.classList.add('active');
-    document.querySelectorAll('.portfolio-card').forEach(function(c){
-      c.style.display = (cat==='all' || c.getAttribute('data-category')===cat) ? 'block' : 'none';
-    });
-  });
-});
-document.querySelectorAll('.card-inner').forEach(function(c){
-  c.addEventListener('click', function(){ c.classList.toggle('is-flipped'); });
-});
+        <div id="tab-hw" hidden>
+            <div class="filter-bar" id="hwFilter">
+                <button class="filter-btn active" data-hw="all">Бүгд</button>
+                <button class="filter-btn" data-hw="hinge">Нугас</button>
+                <button class="filter-btn" data-hw="rail">Зам</button>
+                <button class="filter-btn" data-hw="handle">Бариул</button>
+                <button class="filter-btn" data-hw="slide">Гүйдэг хаалга</button>
+                <button class="filter-btn" data-hw="light">Гэрэл</button>
+            </div>
+            <div class="mat-grid" id="hwGrid"></div>
+        </div>
 
-/* ---- Тусдаа цонх ---- */
-var modal = document.getElementById('worksModal');
-var mList = document.getElementById('mList'), mView = document.getElementById('mView');
-var current = 0;
+        <div id="tab-vid" hidden><div class="grid" id="videoGrid"></div></div>
+        <div id="tab-post" hidden><div class="grid" id="postGrid"></div></div>
+    </div>
+</div>
 
-var grid = document.getElementById('worksGrid');
-grid.innerHTML = WORKS.map(function(w,i){
-  return '<div class="work" data-i="'+i+'"><div class="thumb">'+imgTag(w)+'</div>'+
-         '<div class="body"><h4>'+esc(w.title)+'</h4><div class="p">'+money(w.price)+'</div></div></div>';
-}).join('');
-grid.addEventListener('click', function(e){
-  var el = e.target.closest('.work'); if(el) showWork(+el.getAttribute('data-i'));
-});
+<!-- ===== Материал/тоноглолын дэлгэрэнгүй (дээр нь гарах цонх) ===== -->
+<div class="modal modal-top" id="detModal" hidden role="dialog" aria-modal="true" aria-label="Дэлгэрэнгүй">
+    <div class="modal-box">
+        <button class="modal-close" id="detClose" aria-label="Хаах">&times;</button>
+        <div id="detBody"></div>
+    </div>
+</div>
 
-function openModal(){ modal.hidden = false; document.body.classList.add('lock'); showList(); }
-function closeModal(){ modal.hidden = true; document.body.classList.remove('lock'); }
-function showList(){ mView.hidden = true; mList.hidden = false; }
-function showWork(i){
-  current = (i + WORKS.length) % WORKS.length;
-  var w = WORKS[current];
-  document.getElementById('vImg').innerHTML = imgTag(w);
-  document.getElementById('vTitle').textContent = w.title;
-  document.getElementById('vPrice').textContent = 'Хийсэн үнэ: ' + money(w.price);
-  document.getElementById('vInfo').textContent = w.info;
-  mList.hidden = true; mView.hidden = false;
-  modal.querySelector('.modal-box').scrollTop = 0;
-}
-document.getElementById('openWorks').addEventListener('click', openModal);
-document.getElementById('mClose').addEventListener('click', closeModal);
-document.getElementById('mBack').addEventListener('click', showList);
-document.getElementById('vPrev').addEventListener('click', function(){ showWork(current-1); });
-document.getElementById('vNext').addEventListener('click', function(){ showWork(current+1); });
-document.getElementById('vOrder').addEventListener('click', closeModal);
-modal.addEventListener('click', function(e){ if(e.target===modal) closeModal(); });
-document.addEventListener('keydown', function(e){
-  if(modal.hidden) return;
-  if(e.key==='Escape') closeModal();
-  if(!mView.hidden){
-    if(e.key==='ArrowLeft') showWork(current-1);
-    if(e.key==='ArrowRight') showWork(current+1);
-  }
-});
-
-/* ---- Форм (Formspree) ---- */
-document.getElementById('f').addEventListener('submit', function(e){
-  e.preventDefault();
-  var form = e.target, out = document.getElementById('out');
-  var btn = form.querySelector('button[type="submit"]');
-  btn.disabled = true; btn.textContent = 'Илгээж байна...';
-  fetch(form.action, {method:'POST', body:new FormData(form), headers:{'Accept':'application/json'}})
-  .then(function(r){
-    out.style.display = 'block';
-    if(r.ok){
-      out.style.borderColor = 'var(--wood)'; out.style.color = 'var(--ink)';
-      out.textContent = 'Баярлалаа! Таны хүсэлтийг хүлээн авлаа. Бид тантай удахгүй холбогдоно.';
-      form.reset();
-    }else{
-      out.style.borderColor = 'red'; out.style.color = 'red';
-      out.textContent = 'Алдаа гарлаа. Та дахин оролдоно уу.';
-    }
-  })
-  .catch(function(){
-    out.style.display = 'block'; out.style.borderColor = 'red'; out.style.color = 'red';
-    out.textContent = 'Холболтын алдаа гарлаа. Дахин оролдоно уу.';
-  })
-  .finally(function(){ btn.disabled = false; btn.textContent = 'Хүсэлт илгээх'; });
-});
-</script>
+<script src="script.js"></script>
 </body>
 </html>
